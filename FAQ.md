@@ -3,7 +3,7 @@
 
 <br>
 
-### Q: Is this license open source? Can I use projects licensed under it it commercially?
+### Q: Is this license open source? Can I use projects licensed under it commercially?
 **A**: *No*. This license is not open source, OSI approved, or a BSD license, despite it being forked and built from its bones. It's better to call it free or public source or something, rather than open source.
 
 You **can not** take projects under this license and use them commercially, monetize them, resell them, or use them as SaaS unless you have significantly altered their core functionality (>50% new code).
