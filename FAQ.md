@@ -30,7 +30,7 @@ If something made under this license is useful, free use isn't restricted. Just 
 <br>
 
 ### Q: How is ">50% new code" calculated?
-**A**: By functional significance, not just new lines of code. You can use parts of the work, but you can't copy it wholesale and expect to not get a DMCA you if you try to sell it. Adding trivial wrappers or UI doesn't count as "new code" in NCCL licensed projects, you can license that as your own thing that interacts with the NCCL thing, that's totally fine to do that.
+**A**: By functional significance, not just new lines of code. You can use parts of the work, but you can't copy it wholesale and expect to not get a DMCA if you try to sell it. Adding trivial wrappers or UI doesn't count as "new code" in NCCL licensed projects, you can license that as your own thing that interacts with the NCCL thing, that's totally fine to do that.
 
 When in doubt: can you sell the thing without their code? No? Don't sell it.
 
